@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cup5qjv7uh4fo"]
+
+[ext_resource type="Script" uid="uid://idkxabt1wc81" path="res://src/ui/main_menu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control" unique_id=1278741162]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_menu")
+
+[node name="MenuBody" type="VBoxContainer" parent="." unique_id=384580174]
+layout_mode = 0
+alignment = 1
+
+[node name="OptionList" type="VBoxContainer" parent="MenuBody" unique_id=1863556880]
+layout_mode = 2
+
+[node name="Play" type="Button" parent="MenuBody/OptionList" unique_id=1457172613]
+layout_mode = 2
+text = "Play"
+
+[node name="Create" type="Button" parent="MenuBody/OptionList" unique_id=831569433]
+layout_mode = 2
+text = "Create"
+
+[node name="Settings" type="Button" parent="MenuBody/OptionList" unique_id=1296398276]
+layout_mode = 2
+text = "Settings"
+
+[node name="Exit" type="Button" parent="MenuBody/OptionList" unique_id=2057889058]
+layout_mode = 2
+text = "Exit"
+
+[node name="StatusLine" type="Label" parent="MenuBody" unique_id=1612405329]
+layout_mode = 2
+
+[node name="VersionLine" type="Label" parent="." unique_id=24800678]
+layout_mode = 0
